@@ -1,11 +1,6 @@
 # Uplift Modelling for Targeted Email Marketing
 
 > Identifying which retail customers are **genuinely persuaded** by a promotional email — not just those who would have bought anyway.
-
-![Python](https://img.shields.io/badge/Python-3.10+-blue)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange)
-![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-red)
-
 ---
 
 ## Overview
